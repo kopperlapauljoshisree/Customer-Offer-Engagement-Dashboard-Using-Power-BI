@@ -1,0 +1,2 @@
+# Customer-Offer-Engagement-Dashboard-Using-Power-BI
+Power BI project analyzing customer engagement and promotional offer effectiveness. Built a star schema model using customers, offers, and events datasets. Created KPIs, funnel analysis, customer segmentation, and transaction behavior insights to evaluate redemption rates, offer performance, and spending patterns before and after offer completion.
